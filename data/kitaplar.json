@@ -1,0 +1,71 @@
+{
+  "_aciklama": "Ana sayfadaki kitaplık rafının kaynağı. Yeni kitap eklemek için 'kitaplar' listesine bir nesne ekle; sıralama burada yazdığın sıradır. durum: 'okudum' | 'okuyacagim'. 'not' isteğe bağlıdır (kendi cümlen). 'kapak' kapak rengidir: clay | forest | sand | ink. 'isaret' kapağın köşesindeki harftir; yazılmazsa başlığın ilk harfi kullanılır.",
+  "kitaplar": [
+    {
+      "baslik": "Ego Düşmanındır",
+      "yazar": "Ryan Holiday",
+      "not": "Listedeki en çok işime yarayan kitap. Çoğu kitap sana bir şey ekliyor; bu kitap bir şey çıkarıyor.",
+      "durum": "okudum",
+      "kapak": "clay"
+    },
+    {
+      "baslik": "Kendime Düşünceler",
+      "yazar": "Marcus Aurelius",
+      "not": "İyi bir insanın nasıl olması gerektiğini tartışmayı bırak. Öyle ol.",
+      "durum": "okudum",
+      "kapak": "forest"
+    },
+    {
+      "baslik": "İçsel Huzur Yaşama Sanatı",
+      "yazar": "Epiktetos",
+      "not": "Seni üzen şey olayın kendisi değil, olay hakkında düşündüklerin. Bu ayrım gerçekten sakinleştiriyor.",
+      "durum": "okudum",
+      "kapak": "sand"
+    },
+    {
+      "baslik": "Ustalık",
+      "yazar": "Robert Greene",
+      "not": "Çıraklık fikri doğru: yeni bir yere girince önce susup öğrenmek. Yazılımda birebir karşılığı var.",
+      "durum": "okudum",
+      "kapak": "ink"
+    },
+    {
+      "baslik": "Yaşamın Kısalığı Üzerine",
+      "yazar": "Seneca",
+      "not": "Kısa bir ömrümüz yok, çoğunu israf ediyoruz. Bu cümle kitabın içinde bambaşka çarpıyor.",
+      "durum": "okudum",
+      "kapak": "forest"
+    },
+    {
+      "baslik": "Savaş Sanatı",
+      "yazar": "Sun Tzu",
+      "not": "En yüksek ustalık, savaşmadan kazanmaktır. Bir savaş kitabı bile \"her kavgaya gir\" demiyor.",
+      "durum": "okudum",
+      "kapak": "clay"
+    },
+    {
+      "baslik": "Engel Yolun Kendisidir",
+      "yazar": "Ryan Holiday",
+      "durum": "okudum",
+      "kapak": "sand"
+    },
+    {
+      "baslik": "Disiplin Kaderindir",
+      "yazar": "Ryan Holiday",
+      "durum": "okudum",
+      "kapak": "ink"
+    },
+    {
+      "baslik": "Sakinlik Anahtardır",
+      "yazar": "Ryan Holiday",
+      "durum": "okudum",
+      "kapak": "clay"
+    },
+    {
+      "baslik": "Akıl Sanatı",
+      "yazar": "Baltasar Gracián",
+      "durum": "okudum",
+      "kapak": "forest"
+    }
+  ]
+}

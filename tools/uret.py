@@ -17,9 +17,9 @@ BASE = "https://necmeddincunedioglu.com/"
 SABIT_SAYFALAR = [
     ("", "1.0"),
     ("yazilar.html", "0.9"),
-    ("teknik.html", "0.9"),
     ("hakkimda.html", "0.8"),
     ("projelerim.html", "0.8"),
+    ("kitaplik.html", "0.7"),
     ("proje-fizyoterapi-ai.html", "0.7"),
     ("proje-ntradeweb.html", "0.7"),
     ("proje-usetoolsuite.html", "0.7"),
@@ -68,7 +68,7 @@ def rss(kayitlar):
                 '    <atom:link href="%srss.xml" rel="self" type="application/rss+xml"/>' % BASE]
     for k in kayitlar:
         tarih = datetime.strptime(k["tarih"], "%Y-%m-%d").strftime("%a, %d %b %Y 09:00:00 +0000")
-        tur = "Yazı" if k["tur"] == "yazi" else "Not"
+        tur = "Yazı" if k["tur"] == "yazi" else "Teknik"
         satirlar += ["    <item>",
                      "      <title>%s</title>" % escape(k["baslik"]),
                      "      <link>%s%s</link>" % (BASE, k["url"]),

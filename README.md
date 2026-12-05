@@ -5,9 +5,12 @@ JavaScript ile statik olarak geliştirilmiştir; herhangi bir build adımı gere
 
 ## İçerik
 
-- **Ana Sayfa**: Kısa tanıtım, son yazılar, "Şu sıralar" bloğu ve hızlı erişim kartları
-- **Yazılar**: Teknik olmayan yazıların akışı; etiketle süzülebilir ve aranabilir
-- **Teknik**: Yazılım tarafındaki yazılar ve notlar; aynı süzgeç/arama düzeni
+- **Ana Sayfa**: Kısa tanıtım, "Şu sıralar" bloğu, son yazılar, raftan dört kitap, seçili
+  ürünler ve izleme notu kartı
+- **Yazılar**: Teknik olan olmayan bütün içerik tek akışta; tür (Hepsi / Yazılar / Teknik),
+  etiket ve arama ile süzülür. Ayrı bir Teknik sayfası yok; `teknik.html` yalnızca
+  `yazilar.html?tur=teknik` adresine yönlendiren bir kalıntıdır.
+- **Kitaplık**: Okunan kitaplar ve okuma listesi; durumuna göre süzülebilir
 - **Hakkımda**: Anlatı biçiminde tanıtım — neyle uğraştığım, nasıl çalıştığım, kısa yol haritası ve araçlar
 - **Projelerim**: Filtrelenebilir proje galerisi (Yapay Zeka / Web Uygulaması) ve proje detay sayfaları
 
@@ -36,11 +39,12 @@ Tüm içerik listesi tek bir dosyadan okunur: `data/posts.json`.
 }
 ```
 
-- `tur`: `"yazi"` (Yazılar sayfası) veya `"teknik"` (Teknik sayfası).
+- `tur`: `"yazi"` ya da `"teknik"`. İkisi de aynı akışta listelenir; tür yalnızca
+  süzgeci ve satırdaki "Teknik" rozetini belirler.
 - İsteğe bağlı `durum` alanı içeriğin olgunluğunu gösterir: `fikir` | `gelisiyor` | `olgun`.
   `guncelleme` tarihi de eklenebilir.
-- Kayıt eklendiği anda ana sayfadaki "Son Yazılar", `yazilar.html` ve `notlar.html`
-  listeleri kendiliğinden güncellenir; etiket süzgeci de etiketlerden otomatik üretilir.
+- Kayıt eklendiği anda ana sayfadaki "Son Yazılar" ve `yazilar.html` listesi kendiliğinden
+  güncellenir; tür ve etiket süzgeçleri de kayıtlardan otomatik üretilir.
 - İçerik listesi boşken ana sayfadaki "Son Yazılar" bölümü kendiliğinden gizlenir.
 5. `python3 tools/uret.py` çalıştır — `sitemap.xml` ve `rss.xml` yeniden üretilir.
 
@@ -101,10 +105,50 @@ sayfada varsa devreye girer, yoksa hiçbir şey yapmaz.
 
 ## Tasarım
 
-- Renk paleti NC logosundan türetilmiştir: koyu orman yeşili (`#16241d`) + altın/krem (`#a8842e` / `#c9a961`)
-- Başlıklarda Playfair Display (serif), metinlerde Poppins
-- Açık/koyu tema desteği (`js/theme.js` + `<head>` içindeki FOUC önleyici inline script; sistem temasına da uyar)
-- Tamamen responsive
+Arayüz, "dijital bahçe" tasarım paketine göre kurulmuştur: kâğıt zeminli, ince çizgilerle
+bölünmüş, editoryal bir düzen.
+
+- **Renkler:** kâğıt `#faf9f6`, mürekkep `#1a1a1a`, orman yeşili `#3f5948`, yaprak yeşili `#52705b`,
+  çizgi `#dcd9d0`. Raf kapaklarında kil `#a9553f`, kum `#d5c6a7`, is `#292a2a`.
+- **Tipografi:** başlıklar ve yazı gövdesi Newsreader (serif), arayüz metinleri DM Sans.
+  Değişkenler: `--serif`, `--sans`.
+- **Kitap rafı:** kapaklar görsel değil, tipografiktir: `.book-cover` üzerine ton rengi ve
+  ince bir doku bindirilir. Renkler `data/kitaplar.json` içindeki `ton` alanından gelir.
+- **Düzen:** `.site-shell` (en çok 1440 piksel) + `.topbar` / `.site-footer`; bölümler
+  `.content-section` ile ince çizgilerle ayrılır. Yazı sayfalarında okuma kolonu 720 piksel.
+- **İkon yok:** oklar tek bir satır içi SVG (`.arrow-icon`), sosyal bağlantılar metin olarak.
+  Font Awesome bağımlılığı kaldırıldı.
+- Tek tema (kâğıt) vardır; açık/koyu tema değiştirici ve `js/theme.js` kaldırılmıştır.
+- Tamamen responsive: 900 piksel altında gezinme yatay kayan bir şeride döner.
+
+## Kitaplık
+
+Raf `data/kitaplar.json` dosyasından okunur ve `js/kitaplik.js` ile basılır. Tüm liste
+`kitaplik.html` sayfasında; ana sayfada yalnızca ilk dört kitap görünür. Her kayıt şöyle:
+
+```json
+{
+  "baslik": "Ego Düşmanındır",
+  "yazar": "Ryan Holiday",
+  "not": "Rafta neden durduğuna dair kendi cümlen.",
+  "durum": "okudum",
+  "kapak": "clay"
+}
+```
+
+- `durum`: `okudum` | `okuyacagim`. `okuyacagim` olanlarda kartta "Okuma listesinde"
+  etiketi çıkar.
+- `kapak`: kapak rengi — `clay` | `forest` | `sand` | `ink`.
+- `isaret` (isteğe bağlı): kapağın köşesindeki harf; yazılmazsa başlığın ilk harfi kullanılır.
+- `not` isteğe bağlıdır; yazılmazsa kart yalnızca kapak ve künye gösterir.
+- Sıralama JSON'daki sıradır.
+
+Rafı basan `<div class="book-grid" data-book-shelf>` şu öznitelikleri tanır:
+`data-limit="4"` (en fazla kaç kitap), `data-durum="okudum"` (yalnızca o durum),
+`data-filtre="true"` (durum süzgeci kurulsun). Süzgeç düğmeleri sayfaya elle yazılmaz;
+`kitaplik.html` içindeki `<div class="book-filters" data-book-filter hidden>` kabına
+verideki durumlardan üretilir — listede tek bir durum varsa süzgeç hiç görünmez.
+Süzgeçsiz bir raf boş kalırsa bölüm kendiliğinden gizlenir.
 
 ## SEO & Paylaşım
 
@@ -123,35 +167,39 @@ sayfada varsa devreye girer, yoksa hiçbir şey yapmaz.
 ├── index.html               # Ana sayfa
 ├── hakkimda.html            # Hakkımda
 ├── projelerim.html          # Proje galerisi
+├── kitaplik.html            # Kitaplık (durum süzgeci)
 ├── proje-*.html             # Proje detay sayfaları
-├── yazilar.html             # Yazı listesi (etiket süzgeci + arama)
-├── teknik.html              # Teknik içerik listesi (aynı düzen)
+├── yazilar.html             # Tek akış (tür + etiket süzgeci + arama)
+├── teknik.html              # Eski adresi koruyan yönlendirme (noindex)
 ├── yazi-*.html              # Tekil içerik sayfaları (şablondan üretilir)
 ├── sablon-yazi.html         # Yeni yazı şablonu (noindex)
 ├── data/posts.json          # Tüm yazı ve notların listesi
+├── data/kitaplar.json       # Ana sayfadaki kitaplık rafı
 ├── tools/uret.py            # sitemap.xml + rss.xml üreteci
 ├── rss.xml                  # (üretilir — elle düzenleme)
 ├── favicon.png / apple-touch-icon.png
 ├── sitemap.xml / robots.txt
 ├── img/                     # Optimize edilmiş görseller (kapaklar, profil, logo, og)
 ├── css/
-│   ├── style.css            # Palet, tipografi, navbar, hero, featured, footer, dark tema
+│   ├── style.css            # Tasarım değişkenleri, üst çubuk, giriş, kitap rafı, alt bilgi, 404
 │   ├── hakkimda.css
 │   ├── projelerim.css
+│   ├── kitaplik.css         # Kitaplık sayfası (süzgeç + raf aralıkları)
 │   ├── proje-detay.css
-│   ├── blog.css             # Yazı/not listeleri, süzgeçler, okuma düzeni
-│   └── okuma.css            # Uzun yazı düzeni (ilerleme çubuğu, içindekiler, video kartı)
+│   ├── blog.css             # Yazı akışı, tür/etiket süzgeçleri, tekil yazı sayfası temeli
+│   └── okuma.css            # Uzun yazı düzeni (ilerleme çubuğu, içindekiler, video kartı, şekiller)
 └── js/
-    ├── script.js            # Menü, navbar scroll, kart animasyonları, yıl güncelleme
-    ├── theme.js             # Tema değiştirici
+    ├── script.js            # Alt bilgideki yıl, proje galerisi
     ├── projelerim.js        # Proje filtreleme
-    ├── posts.js             # data/posts.json'u okuyup listeleri basar; etiket süzgeci, boş durum
+    ├── posts.js             # data/posts.json'u okuyup akışı basar; tür + etiket süzgeci, arama
+    ├── kitaplik.js          # data/kitaplar.json'u okuyup rafı basar; durum süzgeci
     ├── okuma.js             # Okuma ilerleme çubuğu, içindekiler takibi, tıklayınca yüklenen video
     └── sekil.js             # Etkileşimli şekiller (soyutlama merdiveni, Amdahl grafiği)
 ```
 
 ## Notlar
 
-- Sitede kişisel fotoğraf kullanılmıyor; görsel kimlik NC logosu ve yeşil/altın palet üzerinden kurulu.
+- Sitede kişisel fotoğraf kullanılmıyor; görsel kimlik daire içindeki NC harfleri ve kâğıt/orman
+  yeşili palet üzerinden kurulu.
 - Proje kapakları: canlı sitelerin ekran görüntüleri (PomoStat, UseToolSuite) ve
   YouTube tanıtım videolarının kapakları (NTradeWeb, Fizyoterapi AI).

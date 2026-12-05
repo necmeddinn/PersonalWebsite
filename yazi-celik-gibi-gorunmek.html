@@ -15,7 +15,7 @@
     <link rel="canonical" href="https://necmeddincunedioglu.com/yazi-celik-gibi-gorunmek.html">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <meta name="theme-color" content="#16241d">
+    <meta name="theme-color" content="#faf9f6">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Necmeddin Cunedioğlu">
     <meta property="og:locale" content="tr_TR">
@@ -31,24 +31,13 @@
     <meta name="twitter:description" content="Sosyal medyanın disiplin içeriği Stoacılığı ve Robert Greene'i bir zırh reçetesine indirgiyor. Nerede bozuluyor, düzgün hâli neye benziyor?">
     <meta name="twitter:image" content="https://necmeddincunedioglu.com/img/og-cover.jpg">
     <title>Çelik Gibi Görünmek | Necmeddin Cunedioğlu</title>
-    <script>
-      // Tema tercihini stiller yüklenmeden uygula (koyu temada beyaz parlamayı önler)
-      (function () {
-        try {
-          var t = localStorage.getItem('theme');
-          if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-          document.documentElement.setAttribute('data-theme', t);
-        } catch (e) {}
-      })();
-    </script>
     <link rel="alternate" type="application/rss+xml" title="Necmeddin Cunedioğlu — Yazılar ve Teknik Notlar" href="rss.xml">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/blog.css">
     <link rel="stylesheet" href="css/okuma.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -73,38 +62,26 @@
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">İçeriğe geç</a>
     <div class="reading-progress" aria-hidden="true"><span></span></div>
 
-    <div class="page-container">
-        <!-- Navigation -->
-        <nav class="navbar">
-            <div class="navbar-container">
-                <div class="logo"><a href="index.html"><img src="img/logo-160.jpg" alt="NC Logo" width="65" height="65"></a></div>
-                <button class="menu-toggle" type="button" aria-label="Menüyü aç/kapat" aria-expanded="false">
-                    <div class="bar"></div>
-                    <div class="bar"></div>
-                    <div class="bar"></div>
-                </button>
-                <ul class="nav-menu">
-                    <li class="nav-item active"><a href="yazilar.html">Yazılar</a></li>
-                    <li class="nav-item"><a href="teknik.html">Teknik</a></li>
-                    <li class="nav-item"><a href="hakkimda.html">Hakkımda</a></li>
-                    <li class="nav-item"><a href="projelerim.html">Projeler</a></li>
-                </ul>
-                <div class="theme-toggle">
-                    <button id="theme-toggle-btn" aria-label="Tema değiştir">
-                        <i class="fas fa-sun"></i>
-                        <i class="fas fa-moon"></i>
-                    </button>
-                </div>
-            </div>
-        </nav>
+    <div class="site-shell" id="top">
+        <header class="topbar">
+            <a class="wordmark" href="index.html" aria-label="Necmeddin Cunedioğlu, ana sayfa"><img src="img/logo-160.jpg" alt="NC logosu" width="44" height="44"></a>
+            <nav aria-label="Ana gezinme">
+                <a href="yazilar.html" aria-current="page">Yazılar</a>
+                <a href="kitaplik.html">Kitaplık</a>
+                <a href="projelerim.html">Projeler</a>
+                <a href="hakkimda.html">Hakkımda</a>
+            </nav>
+            <a class="contact-link" href="mailto:necmeddincunedioglu@gmail.com">Yazışmak için <svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></a>
+        </header>
 
-        <article class="post-article okuma">
+        <article id="main-content" class="post-article okuma">
             <div class="container">
                 <div class="post-header">
                     <a href="yazilar.html" class="post-back">&larr; Tüm yazılar</a>
-                    <span class="post-kicker"><i class="fas fa-scale-balanced"></i> Eleştiri</span>
+                    <span class="post-kicker">Eleştiri</span>
                     <h1>Çelik Gibi Görünmek</h1>
                     <p class="post-dek">
                         Sosyal medyadan görüp on kitap okudum. Fark ettiğim şey kitaplarla ilgili değildi:
@@ -502,30 +479,28 @@
             </div>
         </article>
 
-        <!-- Footer -->
-        <footer>
-            <div class="container">
-                <div class="footer-content">
-                    <div class="footer-logo"><img src="img/logo-160.jpg" alt="NC Logo" width="65" height="65"></div>
-                    <div class="social-links">
-                        <a href="https://github.com/necmeddinn" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/necmeddincunedioglu/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://x.com/necmeddin_1?s=21" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="fab fa-twitter"></i></a>
-                        <a href="https://www.instagram.com/necmeddin_1?igsh=MTdobDNxcmhlMzJ6dg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.youtube.com/@necmeddin_1" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                        <a href="rss.xml" aria-label="RSS akışı"><i class="fas fa-rss"></i></a>
-                        <a href="mailto:necmeddincunedioglu@gmail.com" aria-label="E-posta gönder"><i class="fas fa-envelope"></i></a>
-                    </div>
+        <footer class="site-footer">
+            <div class="footer-signoff">
+                <p class="eyebrow">Yazışalım</p>
+                <h2>Bir şey sormak ya da eklemek istersen kapı açık.</h2>
+                <a class="footer-mail" href="mailto:necmeddincunedioglu@gmail.com">necmeddincunedioglu@gmail.com</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Necmeddin Cunedioğlu</p>
+                <div class="social-links">
+                    <a href="https://github.com/necmeddinn" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.youtube.com/@necmeddin_1" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    <a href="https://www.linkedin.com/in/necmeddincunedioglu/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://x.com/necmeddin_1?s=21" target="_blank" rel="noopener noreferrer">X</a>
+                    <a href="https://www.instagram.com/necmeddin_1?igsh=MTdobDNxcmhlMzJ6dg==" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="rss.xml">RSS</a>
                 </div>
-                <div class="footer-bottom">
-                    <p>&copy; <span id="current-year">2023</span> Necmeddin Cunedioğlu. Tüm hakları saklıdır.</p>
-                </div>
+                <a class="footer-top-link" href="#top">Başa dön ↑</a>
             </div>
         </footer>
     </div>
 
     <script src="js/script.js"></script>
-    <script src="js/theme.js"></script>
     <script src="js/okuma.js"></script>
 </body>
 </html>

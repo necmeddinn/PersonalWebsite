@@ -11,263 +11,194 @@
 </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Yapay zeka ve web projelerim: LSTM tabanlı hisse fiyat tahmini, TÜBİTAK destekli fizyoterapi analizi, PomoStat, UseToolSuite, Come Back, Plaka Tanıma ve Pratik İngilizce.">
+    <meta name="description" content="Necmeddin Cunedioğlu'nun geliştirdiği projeler: yapay zeka uygulamaları ve web platformları. Fikirden yayına giden işler ve canlı bağlantıları.">
     <link rel="canonical" href="https://necmeddincunedioglu.com/projelerim.html">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <meta name="theme-color" content="#16241d">
+    <meta name="theme-color" content="#faf9f6">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Necmeddin Cunedioğlu">
     <meta property="og:locale" content="tr_TR">
     <meta property="og:title" content="Projelerim | Necmeddin Cunedioğlu">
-    <meta property="og:description" content="Yapay zeka ve web projelerim: LSTM tabanlı hisse fiyat tahmini, TÜBİTAK destekli fizyoterapi analizi, PomoStat, UseToolSuite, Come Back, Plaka Tanıma ve Pratik İngilizce.">
+    <meta property="og:description" content="Yapay zeka uygulamaları ve web platformları. Fikirden yayına giden işler ve canlı bağlantıları.">
     <meta property="og:url" content="https://necmeddincunedioglu.com/projelerim.html">
     <meta property="og:image" content="https://necmeddincunedioglu.com/img/og-cover.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Projelerim | Necmeddin Cunedioğlu">
-    <meta name="twitter:description" content="Yapay zeka ve web projelerim: LSTM tabanlı hisse fiyat tahmini, TÜBİTAK destekli fizyoterapi analizi, PomoStat, UseToolSuite, Come Back, Plaka Tanıma ve Pratik İngilizce.">
+    <meta name="twitter:description" content="Yapay zeka uygulamaları ve web platformları. Fikirden yayına giden işler ve canlı bağlantıları.">
     <meta name="twitter:image" content="https://necmeddincunedioglu.com/img/og-cover.jpg">
     <title>Projelerim | Necmeddin Cunedioğlu</title>
-    <script>
-      // Tema tercihini stiller yüklenmeden uygula (koyu temada beyaz parlamayı önler)
-      (function () {
-        try {
-          var t = localStorage.getItem('theme');
-          if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-          document.documentElement.setAttribute('data-theme', t);
-        } catch (e) {}
-      })();
-    </script>
     <link rel="alternate" type="application/rss+xml" title="Necmeddin Cunedioğlu — Yazılar ve Teknik Notlar" href="rss.xml">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/projelerim.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="page-container">
-        <!-- Navigation -->
-        <nav class="navbar">
-            <div class="navbar-container">
-                <div class="logo"><a href="index.html"><img src="img/logo-160.jpg" alt="NC Logo" width="65" height="65"></a></div>
-                <button class="menu-toggle" type="button" aria-label="Menüyü aç/kapat" aria-expanded="false">
-                    <div class="bar"></div>
-                    <div class="bar"></div>
-                    <div class="bar"></div>
-                </button>
-                <ul class="nav-menu">
-                    <li class="nav-item"><a href="yazilar.html">Yazılar</a></li>
-                    <li class="nav-item"><a href="teknik.html">Teknik</a></li>
-                    <li class="nav-item"><a href="hakkimda.html">Hakkımda</a></li>
-                    <li class="nav-item active"><a href="projelerim.html">Projeler</a></li>
-                </ul>
-                <div class="theme-toggle">
-                    <button id="theme-toggle-btn" aria-label="Tema değiştir">
-                        <i class="fas fa-sun"></i>
-                        <i class="fas fa-moon"></i>
-                    </button>
-                </div>
-            </div>
-        </nav>
+    <a class="skip-link" href="#main-content">İçeriğe geç</a>
+    <div class="site-shell" id="top">
+        <header class="topbar">
+            <a class="wordmark" href="index.html" aria-label="Necmeddin Cunedioğlu, ana sayfa"><img src="img/logo-160.jpg" alt="NC logosu" width="44" height="44"></a>
+            <nav aria-label="Ana gezinme">
+                <a href="yazilar.html">Yazılar</a>
+                <a href="kitaplik.html">Kitaplık</a>
+                <a href="projelerim.html" aria-current="page">Projeler</a>
+                <a href="hakkimda.html">Hakkımda</a>
+            </nav>
+            <a class="contact-link" href="mailto:necmeddincunedioglu@gmail.com">Yazışmak için <svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></a>
+        </header>
 
-        <!-- Page Header -->
-        <header class="page-header">
+        <header class="page-header" id="main-content">
             <div class="container">
-                <h1>Projelerim</h1>
-                <p>Geliştirdiğim ve üzerinde çalıştığım projeler</p>
+                <span class="eyebrow">Projeler</span>
+                <h1>Fikirden <em>yayına</em> giden işler</h1>
+                <p>
+                    Araştırma tarafında çıkan işler ve kendi ihtiyacımdan doğup herkesin kullanımına
+                    açılan ürünler. Türüne göre süzebilirsin.
+                </p>
             </div>
         </header>
 
-        <!-- Projects Section -->
         <section class="projects-section">
             <div class="container">
-                <!-- Project Filters -->
                 <div class="project-filters">
-                    <button class="filter-btn active" data-filter="all">Tümü</button>
-                    <button class="filter-btn" data-filter="ai">Yapay Zeka</button>
-                    <button class="filter-btn" data-filter="web">Web Uygulaması</button>
+                    <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Tümü</button>
+                    <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">Yapay Zeka</button>
+                    <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web Uygulaması</button>
                 </div>
 
-                <!-- Projects Grid -->
                 <div class="projects-grid">
-                    <!-- Project 1 - NTradeWeb -->
                     <article class="project-card" data-category="ai">
-                        <div class="project-image">
-                            <img src="img/ntradeweb-cover.jpg" alt="NTradeWeb hisse fiyat tahmin uygulaması arayüzü" width="960" height="540" loading="lazy" />
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="proje-ntradeweb.html" title="Proje detaylarını görüntüle"><i class="fas fa-arrow-right"></i></a>
-                                    <a href="https://youtu.be/3FCiwLvnG2A?si=cTjF_tZdQcPNP85L" target="_blank" rel="noopener noreferrer" title="Tanıtım videosunu YouTube'da aç" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                                </div>
-                            </div>
-                        </div>
+                        <a class="project-image" href="proje-ntradeweb.html" tabindex="-1" aria-hidden="true">
+                            <img src="img/ntradeweb-cover.jpg" alt="NTradeWeb hisse fiyat tahmin uygulaması arayüzü" width="960" height="540" loading="lazy">
+                        </a>
                         <div class="project-info">
-                            <h3>Yapay Zeka Destekli Hisse Senedi Fiyat Tahmin Uygulaması (Lisans Bitirme Projesi)</h3>
-                            <p>
-                                Borsa İstanbul hisseleri için LSTM tabanlı derin öğrenme modelleriyle bir sonraki
-                                işlem gününün kapanış fiyatını tahmin eden, Streamlit arayüzlü yapay zeka destekli
-                                fiyat tahmin platformu.
-                            </p>
+                            <h3><a href="proje-ntradeweb.html">Yapay Zeka Destekli Hisse Senedi Fiyat Tahmin Uygulaması</a></h3>
+                            <p>Borsa İstanbul hisseleri için LSTM tabanlı derin öğrenme modelleriyle bir sonraki işlem gününün kapanış fiyatını tahmin eden, Streamlit arayüzlü platform.</p>
                             <div class="project-tech">
                                 <span class="tech-tag">Yapay Zeka</span>
                                 <span class="tech-tag">LSTM</span>
                                 <span class="tech-tag">Python</span>
                                 <span class="tech-tag">Streamlit</span>
                             </div>
-                        </div>
-                    </article>
-
-                    <!-- Project 2 - Yapay Zeka Destekli Fizyoterapi Egzersiz Analizi -->
-                    <article class="project-card" data-category="ai">
-                        <div class="project-image">
-                            <img src="img/fizyoterapi-cover.jpg" alt="Fizyoterapi egzersizlerinin yapay zeka ile gerçek zamanlı analizi" width="960" height="540" loading="lazy" />
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="proje-fizyoterapi-ai.html" title="Proje detaylarını görüntüle"><i class="fas fa-arrow-right"></i></a>
-                                    <a href="https://youtu.be/7voz0SFNclM?si=Nc0eN8mx0c4U6vdF" target="_blank" rel="noopener noreferrer" title="Tanıtım videosunu YouTube'da aç" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                                </div>
+                            <div class="project-links">
+                                <a href="proje-ntradeweb.html">Projeyi oku <svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></a>
+                            <a href="https://youtu.be/3FCiwLvnG2A?si=cTjF_tZdQcPNP85L" target="_blank" rel="noopener noreferrer">YouTube'da izle <span aria-hidden="true">↗</span></a>
                             </div>
                         </div>
+                    </article>
+                    <article class="project-card" data-category="ai">
+                        <a class="project-image" href="proje-fizyoterapi-ai.html" tabindex="-1" aria-hidden="true">
+                            <img src="img/fizyoterapi-cover.jpg" alt="Fizyoterapi egzersizlerinin yapay zeka ile gerçek zamanlı analizi" width="960" height="540" loading="lazy">
+                        </a>
                         <div class="project-info">
-                            <h3>Yapay Zeka Destekli Fizyoterapi Egzersizlerinin Gerçek Zamanlı Analizi ve Takibi (TÜBİTAK 2209-A)</h3>
-                            <p>
-                                Fizyoterapi egzersizlerinin doğru yapılıp yapılmadığını gerçek zamanlı analiz eden,
-                                MediaPipe tabanlı eklem noktası tespiti ve özel algoritmalarla hastaya anlık geri
-                                bildirim, fizyoterapiste ise uzaktan takip imkânı sunan yapay zeka tabanlı takip sistemi.
-                            </p>
+                            <h3><a href="proje-fizyoterapi-ai.html">Fizyoterapi Egzersizlerinin Gerçek Zamanlı Analizi ve Takibi</a></h3>
+                            <p>Egzersizlerin doğru yapılıp yapılmadığını gerçek zamanlı analiz eden, MediaPipe tabanlı eklem noktası tespitiyle hastaya anlık geri bildirim, fizyoterapiste uzaktan takip imkânı sunan sistem.</p>
                             <div class="project-tech">
                                 <span class="tech-tag">AI</span>
                                 <span class="tech-tag">Computer Vision</span>
                                 <span class="tech-tag">MediaPipe</span>
                                 <span class="tech-tag">Python</span>
                             </div>
-                        </div>
-                    </article>
-
-                    <!-- Project 3 - UseToolSuite -->
-                    <article class="project-card" data-category="web">
-                        <div class="project-image">
-                            <img src="img/usetoolsuite-cover.jpg" alt="UseToolSuite platformunun ana sayfası" width="960" height="540" loading="lazy" />
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="proje-usetoolsuite.html" title="Proje detaylarını görüntüle"><i class="fas fa-arrow-right"></i></a>
-                                    <a href="https://usetoolsuite.com/" target="_blank" rel="noopener noreferrer" title="UseToolSuite platformunu yeni sekmede aç"><i class="fas fa-external-link-alt"></i></a>
-                                </div>
+                            <div class="project-links">
+                                <a href="proje-fizyoterapi-ai.html">Projeyi oku <svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></a>
+                            <a href="https://youtu.be/7voz0SFNclM?si=Nc0eN8mx0c4U6vdF" target="_blank" rel="noopener noreferrer">YouTube'da izle <span aria-hidden="true">↗</span></a>
                             </div>
                         </div>
+                    </article>
+                    <article class="project-card" data-category="web">
+                        <a class="project-image" href="proje-usetoolsuite.html" tabindex="-1" aria-hidden="true">
+                            <img src="img/usetoolsuite-cover.jpg" alt="UseToolSuite platformunun ana sayfası" width="960" height="540" loading="lazy">
+                        </a>
                         <div class="project-info">
-                            <h3>UseToolSuite</h3>
-                            <p>
-                                Geliştiriciler için 180'den fazla aracı tek çatı altında toplayan, tamamen tarayıcıda çalışan ve veriyi sunucuya göndermeyen üretkenlik platformu.
-                            </p>
+                            <h3><a href="proje-usetoolsuite.html">UseToolSuite</a></h3>
+                            <p>Geliştiriciler için 180'den fazla aracı tek çatı altında toplayan, tamamen tarayıcıda çalışan ve veriyi sunucuya göndermeyen üretkenlik platformu.</p>
                             <div class="project-tech">
                                 <span class="tech-tag">Astro v5</span>
                                 <span class="tech-tag">TypeScript</span>
                                 <span class="tech-tag">Tailwind CSS v4</span>
                                 <span class="tech-tag">Cloudflare Pages</span>
                             </div>
-                        </div>
-                    </article>
-
-                    <!-- Project 4 - PomoStat -->
-                    <article class="project-card" data-category="web">
-                        <div class="project-image">
-                            <img src="img/pomostat-cover.jpg" alt="PomoStat odak zamanlayıcısı arayüzü" width="960" height="540" loading="lazy" />
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="proje-pomostat.html" title="Proje detaylarını görüntüle"><i class="fas fa-arrow-right"></i></a>
-                                    <a href="https://pomostat.com/" target="_blank" rel="noopener noreferrer" title="PomoStat uygulamasını yeni sekmede aç"><i class="fas fa-external-link-alt"></i></a>
-                                </div>
+                            <div class="project-links">
+                                <a href="proje-usetoolsuite.html">Projeyi oku <svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></a>
+                            <a href="https://usetoolsuite.com/" target="_blank" rel="noopener noreferrer">Canlı site <span aria-hidden="true">↗</span></a>
                             </div>
                         </div>
+                    </article>
+                    <article class="project-card" data-category="web">
+                        <a class="project-image" href="proje-pomostat.html" tabindex="-1" aria-hidden="true">
+                            <img src="img/pomostat-cover.jpg" alt="PomoStat odak zamanlayıcısı arayüzü" width="960" height="540" loading="lazy">
+                        </a>
                         <div class="project-info">
-                            <h3>PomoStat</h3>
-                            <p>
-                                Pomodoro ve analiz ekranını birleştirerek zamanın nasıl geçtiğini grafiklerle görünür kılan; kişisel ihtiyaçlar doğrultusunda geliştirilmiş odak/alışkanlık takip web uygulaması.
-                            </p>
+                            <h3><a href="proje-pomostat.html">PomoStat</a></h3>
+                            <p>Pomodoro ve analiz ekranını birleştirerek zamanın nasıl geçtiğini grafiklerle görünür kılan; kişisel ihtiyaçlar doğrultusunda geliştirilmiş odak ve alışkanlık takip uygulaması.</p>
                             <div class="project-tech">
                                 <span class="tech-tag">React</span>
                                 <span class="tech-tag">Vite</span>
                                 <span class="tech-tag">Supabase</span>
                                 <span class="tech-tag">D3.js</span>
                             </div>
-                        </div>
-                    </article>
-
-                    <!-- Project 5 - Pratik İngilizce -->
-                    <article class="project-card" data-category="web">
-                        <div class="project-image">
-                            <img src="img/pratikingilizcem-cover.jpg" alt="Pratik İngilizce ana sayfası: kelime kapsama oranı ve gramer referansı" width="960" height="540" loading="lazy" />
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="proje-pratikingilizcem.html" title="Proje detaylarını görüntüle"><i class="fas fa-arrow-right"></i></a>
-                                    <a href="https://pratikingilizcem.com/" target="_blank" rel="noopener noreferrer" title="Pratik İngilizce platformunu yeni sekmede aç"><i class="fas fa-external-link-alt"></i></a>
-                                </div>
+                            <div class="project-links">
+                                <a href="proje-pomostat.html">Projeyi oku <svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></a>
+                            <a href="https://pomostat.com/" target="_blank" rel="noopener noreferrer">Canlı site <span aria-hidden="true">↗</span></a>
                             </div>
                         </div>
+                    </article>
+                    <article class="project-card" data-category="web">
+                        <a class="project-image" href="proje-pratikingilizcem.html" tabindex="-1" aria-hidden="true">
+                            <img src="img/pratikingilizcem-cover.jpg" alt="Pratik İngilizce ana sayfası: kelime kapsama oranı ve gramer referansı" width="960" height="540" loading="lazy">
+                        </a>
                         <div class="project-info">
-                            <h3>Pratik İngilizce</h3>
-                            <p>
-                                YDS ve YÖKDİL gibi akademik sınavlara hazırlananlar için kelime kapsama oranını ölçen,
-                                açığın olduğu bandı aralıklı tekrarla kapatan ve gramer konularını sınav ağırlığıyla
-                                etiketleyen ücretsiz çalışma platformu.
-                            </p>
+                            <h3><a href="proje-pratikingilizcem.html">Pratik İngilizce</a></h3>
+                            <p>YDS ve YÖKDİL gibi akademik sınavlara hazırlananlar için kelime kapsama oranını ölçen, açığın olduğu bandı aralıklı tekrarla kapatan ve gramer konularını sınav ağırlığıyla etiketleyen ücretsiz çalışma platformu.</p>
                             <div class="project-tech">
                                 <span class="tech-tag">Astro v5</span>
                                 <span class="tech-tag">Statik Site</span>
                                 <span class="tech-tag">Aralıklı Tekrar</span>
                                 <span class="tech-tag">Eğitim Teknolojisi</span>
                             </div>
-                        </div>
-                    </article>
-                    <!-- Project 6 - Come Back -->
-                    <article class="project-card" data-category="web">
-                        <div class="project-image">
-                            <img src="img/come-back-cover.png" alt="Come Back Geri Kazanım Platformu paneli" width="960" height="540" loading="lazy" />
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="proje-come-back.html" title="Proje detaylarını görüntüle"><i class="fas fa-arrow-right"></i></a>
-                                </div>
+                            <div class="project-links">
+                                <a href="proje-pratikingilizcem.html">Projeyi oku <svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></a>
+                            <a href="https://pratikingilizcem.com/" target="_blank" rel="noopener noreferrer">Canlı site <span aria-hidden="true">↗</span></a>
                             </div>
                         </div>
+                    </article>
+                    <article class="project-card" data-category="web">
+                        <a class="project-image" href="proje-come-back.html" tabindex="-1" aria-hidden="true">
+                            <img src="img/come-back-cover.png" alt="Come Back Geri Kazanım Platformu paneli" width="960" height="540" loading="lazy">
+                        </a>
                         <div class="project-info">
-                            <h3>Come Back — Geri Kazanım Platformu</h3>
-                            <p>
-                                WhatsApp ile eski müşteri geri kazanım SaaS'ının web paneli. İYS/KVKK uyumlu geri kazanım, ROI kanıtı ve Clean Architecture ile React + TypeScript'te geliştirilmiştir.
-                            </p>
+                            <h3><a href="proje-come-back.html">Come Back — Geri Kazanım Platformu</a></h3>
+                            <p>WhatsApp ile eski müşteri geri kazanım SaaS'ının web paneli. İYS/KVKK uyumlu geri kazanım, ROI kanıtı ve Clean Architecture ile React + TypeScript'te geliştirildi.</p>
                             <div class="project-tech">
                                 <span class="tech-tag">React</span>
                                 <span class="tech-tag">TypeScript</span>
                                 <span class="tech-tag">Vite</span>
                                 <span class="tech-tag">Vitest</span>
                             </div>
-                        </div>
-                    </article>
-
-                    <!-- Project 7 - Plaka Tanıma Sistemi -->
-                    <article class="project-card" data-category="ai">
-                        <div class="project-image">
-                            <img src="img/plakatanima-cover.png" alt="YOLO Tabanlı Plaka Tanıma Sistemi arayüzü" width="960" height="540" loading="lazy" />
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="proje-plakatanima.html" title="Proje detaylarını görüntüle"><i class="fas fa-arrow-right"></i></a>
-                                </div>
+                            <div class="project-links">
+                                <a href="proje-come-back.html">Projeyi oku <svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></a>
                             </div>
                         </div>
+                    </article>
+                    <article class="project-card" data-category="ai">
+                        <a class="project-image" href="proje-plakatanima.html" tabindex="-1" aria-hidden="true">
+                            <img src="img/plakatanima-cover.png" alt="YOLO Tabanlı Plaka Tanıma Sistemi arayüzü" width="960" height="540" loading="lazy">
+                        </a>
                         <div class="project-info">
-                            <h3>İki Aşamalı YOLO Tabanlı Plaka Tanıma Sistemi</h3>
-                            <p>
-                                Görüntü ve video akışlarında önce aracı tespit edip ardından plaka okuyan iki aşamalı ALPR pipeline'ı. Canlı kamera arayüzü, bellek optimizasyonu ve Türk plaka formatı desteği.
-                            </p>
+                            <h3><a href="proje-plakatanima.html">İki Aşamalı YOLO Tabanlı Plaka Tanıma Sistemi</a></h3>
+                            <p>Görüntü ve video akışlarında önce aracı tespit edip ardından plaka okuyan iki aşamalı ALPR hattı. Canlı kamera arayüzü, bellek optimizasyonu ve Türk plaka formatı desteği.</p>
                             <div class="project-tech">
                                 <span class="tech-tag">YOLOv8</span>
                                 <span class="tech-tag">PyTorch (MPS)</span>
                                 <span class="tech-tag">OpenCV</span>
                                 <span class="tech-tag">EasyOCR</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="proje-plakatanima.html">Projeyi oku <svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></a>
                             </div>
                         </div>
                     </article>
@@ -275,30 +206,28 @@
             </div>
         </section>
 
-        <!-- Footer -->
-        <footer>
-            <div class="container">
-                <div class="footer-content">
-                    <div class="footer-logo"><img src="img/logo-160.jpg" alt="NC Logo" width="65" height="65"></div>
-                    <div class="social-links">
-                        <a href="https://github.com/necmeddinn" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/necmeddincunedioglu/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://x.com/necmeddin_1?s=21" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="fab fa-twitter"></i></a>
-                        <a href="https://www.instagram.com/necmeddin_1?igsh=MTdobDNxcmhlMzJ6dg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.youtube.com/@necmeddin_1" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                        <a href="rss.xml" aria-label="RSS akışı"><i class="fas fa-rss"></i></a>
-                        <a href="mailto:necmeddincunedioglu@gmail.com" aria-label="E-posta gönder"><i class="fas fa-envelope"></i></a>
-                    </div>
+        <footer class="site-footer">
+            <div class="footer-signoff">
+                <p class="eyebrow">Yazışalım</p>
+                <h2>Bir şey sormak ya da eklemek istersen kapı açık.</h2>
+                <a class="footer-mail" href="mailto:necmeddincunedioglu@gmail.com">necmeddincunedioglu@gmail.com</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Necmeddin Cunedioğlu</p>
+                <div class="social-links">
+                    <a href="https://github.com/necmeddinn" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.youtube.com/@necmeddin_1" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    <a href="https://www.linkedin.com/in/necmeddincunedioglu/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://x.com/necmeddin_1?s=21" target="_blank" rel="noopener noreferrer">X</a>
+                    <a href="https://www.instagram.com/necmeddin_1?igsh=MTdobDNxcmhlMzJ6dg==" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="rss.xml">RSS</a>
                 </div>
-                <div class="footer-bottom">
-                    <p>&copy; <span id="current-year">2023</span> Necmeddin Cunedioğlu. Tüm hakları saklıdır.</p>
-                </div>
+                <a class="footer-top-link" href="#top">Başa dön &uarr;</a>
             </div>
         </footer>
     </div>
 
     <script src="js/script.js"></script>
     <script src="js/projelerim.js"></script>
-    <script src="js/theme.js"></script>
 </body>
-</html> 
+</html>

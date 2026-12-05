@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Kitaplık sayfası — raf düzeni ve durum süzgeci.
+   Kart görünümü (.book-grid, .book-card, .book-cover …) style.css içinde.
+   ========================================================================== */
+
+.page-header p a {
+    border-bottom: 1px solid #c4c0b4;
+    transition: color var(--ease), border-color var(--ease);
+}
+
+.page-header p a:hover {
+    color: var(--leaf);
+    border-color: var(--leaf);
+}
+
+.books-section {
+    padding: clamp(56px, 6vw, 86px) 0 clamp(80px, 9vw, 120px);
+}
+
+.book-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 52px;
+    padding-bottom: 26px;
+    border-bottom: 1px solid var(--soft-line);
+}
+
+.filter-btn {
+    border: 1px solid #d8d4ca;
+    border-radius: 100px;
+    padding: 7px 14px;
+    color: #68655f;
+    font-family: var(--sans);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    line-height: 1;
+    text-transform: uppercase;
+    transition: border-color var(--ease), color var(--ease), background var(--ease);
+}
+
+.filter-btn:hover {
+    border-color: var(--forest);
+    color: var(--forest);
+}
+
+.filter-btn.active {
+    background: var(--forest);
+    border-color: var(--forest);
+    color: var(--paper);
+}
+
+/* Sayfadaki raf ana sayfadakinden daha geniş nefes alsın */
+.books-section .book-grid {
+    row-gap: clamp(46px, 5vw, 68px);
+}
+
+.books-section .book-note {
+    max-width: 34ch;
+}
+
+/* Süzgeç sonucu boşsa */
+.book-empty {
+    padding: 40px 0 10px;
+    color: var(--muted);
+    font-family: var(--serif);
+    font-size: 19px;
+    font-style: italic;
+}

@@ -11,74 +11,54 @@
 </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Merhaba, ben Necmeddin. Bilgisayar mühendisiyim; yapay zeka ve web tarafında çalışıyorum. Neyle uğraştığım, nasıl çalışmayı sevdiğim ve bu sitede ne bulacağın.">
+    <meta name="description" content="Necmeddin Cunedioğlu hakkında: bilgisayar mühendisiyim, yapay zekâ ve web tarafında çalışıyorum. Neyle uğraştığım, nasıl çalışmayı sevdiğim ve kısaca yol.">
     <link rel="canonical" href="https://necmeddincunedioglu.com/hakkimda.html">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <meta name="theme-color" content="#16241d">
-    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#faf9f6">
+    <meta property="og:type" content="profile">
     <meta property="og:site_name" content="Necmeddin Cunedioğlu">
     <meta property="og:locale" content="tr_TR">
     <meta property="og:title" content="Hakkımda | Necmeddin Cunedioğlu">
-    <meta property="og:description" content="Merhaba, ben Necmeddin. Bilgisayar mühendisiyim; yapay zeka ve web tarafında çalışıyorum. Neyle uğraştığım, nasıl çalışmayı sevdiğim ve bu sitede ne bulacağın.">
+    <meta property="og:description" content="Bilgisayar mühendisiyim, yapay zekâ ve web tarafında çalışıyorum. Neyle uğraştığım, nasıl çalışmayı sevdiğim ve kısaca yol.">
     <meta property="og:url" content="https://necmeddincunedioglu.com/hakkimda.html">
     <meta property="og:image" content="https://necmeddincunedioglu.com/img/og-cover.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Hakkımda | Necmeddin Cunedioğlu">
-    <meta name="twitter:description" content="Merhaba, ben Necmeddin. Bilgisayar mühendisiyim; yapay zeka ve web tarafında çalışıyorum. Neyle uğraştığım, nasıl çalışmayı sevdiğim ve bu sitede ne bulacağın.">
+    <meta name="twitter:description" content="Bilgisayar mühendisiyim, yapay zekâ ve web tarafında çalışıyorum. Neyle uğraştığım, nasıl çalışmayı sevdiğim ve kısaca yol.">
     <meta name="twitter:image" content="https://necmeddincunedioglu.com/img/og-cover.jpg">
     <title>Hakkımda | Necmeddin Cunedioğlu</title>
-    <script>
-      // Tema tercihini stiller yüklenmeden uygula (koyu temada beyaz parlamayı önler)
-      (function () {
-        try {
-          var t = localStorage.getItem('theme');
-          if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-          document.documentElement.setAttribute('data-theme', t);
-        } catch (e) {}
-      })();
-    </script>
     <link rel="alternate" type="application/rss+xml" title="Necmeddin Cunedioğlu — Yazılar ve Teknik Notlar" href="rss.xml">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/hakkimda.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="page-container">
-        <!-- Navigation -->
-        <nav class="navbar">
-            <div class="navbar-container">
-                <div class="logo"><a href="index.html"><img src="img/logo-160.jpg" alt="NC Logo" width="65" height="65"></a></div>
-                <button class="menu-toggle" type="button" aria-label="Menüyü aç/kapat" aria-expanded="false">
-                    <div class="bar"></div>
-                    <div class="bar"></div>
-                    <div class="bar"></div>
-                </button>
-                <ul class="nav-menu">
-                    <li class="nav-item"><a href="yazilar.html">Yazılar</a></li>
-                    <li class="nav-item"><a href="teknik.html">Teknik</a></li>
-                    <li class="nav-item active"><a href="hakkimda.html">Hakkımda</a></li>
-                    <li class="nav-item"><a href="projelerim.html">Projeler</a></li>
-                </ul>
-                <div class="theme-toggle">
-                    <button id="theme-toggle-btn" aria-label="Tema değiştir">
-                        <i class="fas fa-sun"></i>
-                        <i class="fas fa-moon"></i>
-                    </button>
-                </div>
-            </div>
-        </nav>
+    <a class="skip-link" href="#main-content">İçeriğe geç</a>
+    <div class="site-shell" id="top">
+        <header class="topbar">
+            <a class="wordmark" href="index.html" aria-label="Necmeddin Cunedioğlu, ana sayfa"><img src="img/logo-160.jpg" alt="NC logosu" width="44" height="44"></a>
+            <nav aria-label="Ana gezinme">
+                <a href="yazilar.html">Yazılar</a>
+                <a href="kitaplik.html">Kitaplık</a>
+                <a href="projelerim.html">Projeler</a>
+                <a href="hakkimda.html" aria-current="page">Hakkımda</a>
+            </nav>
+            <a class="contact-link" href="mailto:necmeddincunedioglu@gmail.com">Yazışmak için <svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></a>
+        </header>
 
-        <!-- Page Header -->
-        <header class="page-header">
+        <header class="page-header" id="main-content">
             <div class="container">
-                <h1>Hakkımda</h1>
-                <p>Kim olduğum, neyle uğraştığım ve buraya neden yazdığım.</p>
+                <span class="eyebrow">Hakkımda</span>
+                <h1>Kim olduğum, neyle <em>uğraştığım</em> ve buraya neden yazdığım</h1>
+                <p>
+                    Burası bir özgeçmiş değil; nasıl çalıştığımı ve neyin peşinde olduğumu anlatmaya
+                    çalıştığım bir sayfa.
+                </p>
             </div>
         </header>
 
@@ -215,9 +195,8 @@
 
                     <div class="timeline">
                         <div class="timeline-item">
-                            <div class="timeline-dot"></div>
+                            <span class="timeline-when">Bugün</span>
                             <div class="timeline-content">
-                                <span class="timeline-when">Bugün</span>
                                 <h4>Bağımsız ürün geliştirme</h4>
                                 <p>
                                     PomoStat, UseToolSuite ve Pratik İngilizce yayında; üçünü de hâlâ
@@ -226,9 +205,8 @@
                             </div>
                         </div>
                         <div class="timeline-item">
-                            <div class="timeline-dot"></div>
+                            <span class="timeline-when">Araştırma</span>
                             <div class="timeline-content">
-                                <span class="timeline-when">Araştırma</span>
                                 <h4>TÜBİTAK 2209-A proje yürütücüsü</h4>
                                 <p>
                                     Yapay zekâ destekli fizyoterapi egzersiz analizi. Arş. Gör. Gökhan Azizoğlu
@@ -237,9 +215,8 @@
                             </div>
                         </div>
                         <div class="timeline-item">
-                            <div class="timeline-dot"></div>
+                            <span class="timeline-when">2020 &ndash; 2025</span>
                             <div class="timeline-content">
-                                <span class="timeline-when">2020 &ndash; 2025</span>
                                 <h4>Erciyes Üniversitesi &mdash; Bilgisayar Mühendisliği</h4>
                                 <p>
                                     Lisans. Yazılımla ilk kez bu yıllarda tanıştım. Bitirme projesi: LSTM
@@ -249,9 +226,8 @@
                             </div>
                         </div>
                         <div class="timeline-item">
-                            <div class="timeline-dot"></div>
+                            <span class="timeline-when">2016 &ndash; 2020</span>
                             <div class="timeline-content">
-                                <span class="timeline-when">2016 &ndash; 2020</span>
                                 <h4>Niğde Cumhuriyet Anadolu Lisesi</h4>
                             </div>
                         </div>
@@ -270,35 +246,35 @@
 
                     <div class="skills-grid">
                         <div class="skill-item">
-                            <div class="skill-icon"><i class="fab fa-python"></i></div>
+                            <span class="skill-icon">dil</span>
                             <h4>Python</h4>
                         </div>
                         <div class="skill-item">
-                            <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                            <span class="skill-icon">derin öğrenme</span>
                             <h4>TensorFlow / Keras</h4>
                         </div>
                         <div class="skill-item">
-                            <div class="skill-icon"><i class="fas fa-eye"></i></div>
+                            <span class="skill-icon">bilgisayarlı görü</span>
                             <h4>MediaPipe / OpenCV</h4>
                         </div>
                         <div class="skill-item">
-                            <div class="skill-icon"><i class="fab fa-react"></i></div>
+                            <span class="skill-icon">arayüz</span>
                             <h4>React</h4>
                         </div>
                         <div class="skill-item">
-                            <div class="skill-icon"><i class="fab fa-js"></i></div>
+                            <span class="skill-icon">dil</span>
                             <h4>JavaScript</h4>
                         </div>
                         <div class="skill-item">
-                            <div class="skill-icon"><i class="fas fa-database"></i></div>
+                            <span class="skill-icon">veri</span>
                             <h4>SQL / Supabase</h4>
                         </div>
                         <div class="skill-item">
-                            <div class="skill-icon"><i class="fab fa-java"></i></div>
+                            <span class="skill-icon">dil</span>
                             <h4>Java</h4>
                         </div>
                         <div class="skill-item">
-                            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                            <span class="skill-icon">sürüm takibi</span>
                             <h4>Git</h4>
                         </div>
                     </div>
@@ -320,23 +296,22 @@
                     <h2>Bu sitede ne var</h2>
 
                     <p>
-                        Üç bölüm var ve üçü de zamanla büyüyor. Menüden gezinebilirsin, ama kısaca:
+                        İki bölüm var ve ikisi de zamanla büyüyor. Menüden gezinebilirsin, ama kısaca:
                     </p>
 
                     <div class="about-links">
                         <a href="yazilar.html">
-                            <i class="fas fa-pen-nib"></i>
                             <strong>Yazılar</strong>
-                            <span>İlgimi çeken her konu. İzlediğim videolardan çıkardığım notlar da burada.</span>
-                        </a>
-                        <a href="teknik.html">
-                            <i class="fas fa-code"></i>
-                            <strong>Teknik</strong>
-                            <span>Yazılım tarafındaki notlar ve üzerine uzun uzun düşündüğüm konular.</span>
+                            <svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg>
+                            <span>
+                                Tek akış: ilgimi çeken her konu, izleme notları ve yazılım üzerine uzun
+                                uzun düşündüğüm <a href="yazilar.html?tur=teknik">teknik yazılar</a>.
+                                Türe ve etikete göre süzülüyor.
+                            </span>
                         </a>
                         <a href="projelerim.html">
-                            <i class="fas fa-cubes"></i>
                             <strong>Projeler</strong>
+                            <svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg>
                             <span>Yukarıda adı geçen işlerin ayrıntılı anlatımı ve canlı bağlantıları.</span>
                         </a>
                     </div>
@@ -350,41 +325,40 @@
                         hesaplarım aşağıda.
                     </p>
                     <div class="profile-social">
-                        <a href="https://github.com/necmeddinn" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/necmeddincunedioglu/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://x.com/necmeddin_1?s=21" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="fab fa-twitter"></i></a>
-                        <a href="https://www.instagram.com/necmeddin_1?igsh=MTdobDNxcmhlMzJ6dg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.youtube.com/@necmeddin_1" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                        <a href="rss.xml" aria-label="RSS akışı"><i class="fas fa-rss"></i></a>
-                        <a href="mailto:necmeddincunedioglu@gmail.com" aria-label="E-posta gönder"><i class="fas fa-envelope"></i></a>
+                        <a href="https://github.com/necmeddinn" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://www.youtube.com/@necmeddin_1" target="_blank" rel="noopener noreferrer">YouTube</a>
+                        <a href="https://www.linkedin.com/in/necmeddincunedioglu/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://x.com/necmeddin_1?s=21" target="_blank" rel="noopener noreferrer">X</a>
+                        <a href="https://www.instagram.com/necmeddin_1?igsh=MTdobDNxcmhlMzJ6dg==" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="mailto:necmeddincunedioglu@gmail.com">E-posta</a>
+                        <a href="rss.xml">RSS</a>
                     </div>
                 </div>
 
             </div>
         </section>
 
-        <!-- Footer -->
-        <footer>
-            <div class="container">
-                <div class="footer-content">
-                    <div class="footer-logo"><img src="img/logo-160.jpg" alt="NC Logo" width="65" height="65"></div>
-                    <div class="social-links">
-                        <a href="https://github.com/necmeddinn" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/necmeddincunedioglu/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://x.com/necmeddin_1?s=21" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="fab fa-twitter"></i></a>
-                        <a href="https://www.instagram.com/necmeddin_1?igsh=MTdobDNxcmhlMzJ6dg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.youtube.com/@necmeddin_1" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                        <a href="mailto:necmeddincunedioglu@gmail.com" aria-label="E-posta gönder"><i class="fas fa-envelope"></i></a>
-                    </div>
+        <footer class="site-footer">
+            <div class="footer-signoff">
+                <p class="eyebrow">Yazışalım</p>
+                <h2>Bir şey sormak ya da eklemek istersen kapı açık.</h2>
+                <a class="footer-mail" href="mailto:necmeddincunedioglu@gmail.com">necmeddincunedioglu@gmail.com</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Necmeddin Cunedioğlu</p>
+                <div class="social-links">
+                    <a href="https://github.com/necmeddinn" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.youtube.com/@necmeddin_1" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    <a href="https://www.linkedin.com/in/necmeddincunedioglu/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://x.com/necmeddin_1?s=21" target="_blank" rel="noopener noreferrer">X</a>
+                    <a href="https://www.instagram.com/necmeddin_1?igsh=MTdobDNxcmhlMzJ6dg==" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="rss.xml">RSS</a>
                 </div>
-                <div class="footer-bottom">
-                    <p>&copy; <span id="current-year">2023</span> Necmeddin Cunedioğlu. Tüm hakları saklıdır.</p>
-                </div>
+                <a class="footer-top-link" href="#top">Başa dön &uarr;</a>
             </div>
         </footer>
     </div>
 
     <script src="js/script.js"></script>
-    <script src="js/theme.js"></script>
 </body>
-</html> 
+</html>
