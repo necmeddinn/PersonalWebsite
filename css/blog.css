@@ -150,7 +150,9 @@
     border-top: 1px solid var(--ink);
 }
 
-.post-list:empty {
+/* Boşken (ya da yalnızca boş durum notu varken) üst çizgi görünmesin */
+.post-list:empty,
+.post-list:has(> .post-empty:only-child) {
     border-top: 0;
 }
 

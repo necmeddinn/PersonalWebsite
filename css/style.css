@@ -67,6 +67,12 @@ button {
     cursor: pointer;
 }
 
+/* hidden özniteliği, display tanımlayan sınıfları da bastırsın
+   (boş bölümler ve süzgeçler JS ile hidden yapılıyor) */
+[hidden] {
+    display: none !important;
+}
+
 :focus-visible {
     outline: 2px solid var(--leaf);
     outline-offset: 4px;

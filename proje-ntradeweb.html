@@ -28,7 +28,7 @@
     <meta name="twitter:description" content="Borsa İstanbul hisseleri için LSTM tabanlı derin öğrenme modelleriyle fiyat tahmini yapan, Streamlit arayüzlü lisans bitirme projesi.">
     <meta name="twitter:image" content="https://necmeddincunedioglu.com/img/ntradeweb-cover.jpg">
     <title>NTradeWeb — Yapay Zeka Destekli Hisse Fiyat Tahmini | Necmeddin Cunedioğlu</title>
-    <link rel="alternate" type="application/rss+xml" title="Necmeddin Cunedioğlu — Yazılar ve Teknik Notlar" href="rss.xml">
+    <link rel="alternate" type="application/rss+xml" title="Necmeddin Cunedioğlu — Yazılar" href="rss.xml">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/proje-detay.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -71,12 +71,11 @@
                     <div class="project-text">
                         <h2>Proje Özeti</h2>
                         <p>
-                            Bu çalışma, Erciyes Üniversitesi Bilgisayar Mühendisliği Bölümü lisans bitirme projesi
-                             kapsamında geliştirilen, Borsa İstanbul (BIST) üzerinde işlem gören hisse senetlerinin
-                              gelecekteki fiyat hareketlerini tahmin edebilen derin öğrenme tabanlı bir karar destek
-                               sistemidir. Proje, zaman serisi analizlerinde güçlü performans sergileyen 
-                               Uzun Kısa Süreli Bellek (LSTM) mimarisini temel alarak, finansal piyasalardaki doğrusal
-                                olmayan trendleri modellemeyi hedefler.
+                            Erciyes Üniversitesi Bilgisayar Mühendisliği lisans bitirme projem. Borsa İstanbul'da işlem
+                            gören hisseler için, zaman serilerinde güçlü olan LSTM mimarisini temel alan bir karar destek
+                            sistemi kurdum; model geçmiş günlerin kapanışına bakıp bir sonraki işlem gününü tahmin ediyor.
+                            Bana en çok öğreten kısım tahminin kendisi değildi: bir modelin ne zaman güvenilmez olduğunu
+                            kullanıcıya göstermenin, doğru tahmin etmek kadar önemli olduğuydu.
                         </p>
                         <p>
                             Model, geçmiş 60 günlük kapanış fiyatı üzerinden öğrenme yapar ve çift katmanlı LSTM

@@ -1,16 +1,20 @@
 # necmeddincunedioglu.com — Kişisel Web Sitesi
 
-Necmeddin Cunedioğlu'nun kişisel sitesi: yazılar, notlar ve projeler. HTML, CSS ve
+Necmeddin Cunedioğlu'nun kişisel sitesi: projeler, yazılar ve kitaplık. HTML, CSS ve
 JavaScript ile statik olarak geliştirilmiştir; herhangi bir build adımı gerektirmez.
+
+**Sitenin bugünkü hâli:** Aralık 2026'da içerik sıfırlandı. Projeler ve kişisel bilgiler
+duruyor; yazı ve kitap listeleri bilinçli olarak boş. Düzen ve altyapı yerinde, içerik
+zamanla elle eklenerek büyüyecek. Boş bölümler sitede kendiliğinden gizlenir.
 
 ## İçerik
 
-- **Ana Sayfa**: Kısa tanıtım, "Şu sıralar" bloğu, son yazılar, raftan dört kitap, seçili
-  ürünler ve izleme notu kartı
+- **Ana Sayfa**: Kısa tanıtım, "Şu sıralar" bloğu, son yazılar (boşken gizli), raftan dört
+  kitap (boşken gizli) ve seçili ürünler
 - **Yazılar**: Teknik olan olmayan bütün içerik tek akışta; tür (Hepsi / Yazılar / Teknik),
   etiket ve arama ile süzülür. Ayrı bir Teknik sayfası yok; `teknik.html` yalnızca
-  `yazilar.html?tur=teknik` adresine yönlendiren bir kalıntıdır.
-- **Kitaplık**: Okunan kitaplar ve okuma listesi; durumuna göre süzülebilir
+  `yazilar.html?tur=teknik` adresine yönlendiren bir kalıntıdır. **Şu an boş.**
+- **Kitaplık**: Okunan kitaplar ve okuma listesi; durumuna göre süzülebilir. **Şu an boş.**
 - **Hakkımda**: Anlatı biçiminde tanıtım — neyle uğraştığım, nasıl çalıştığım, kısa yol haritası ve araçlar
 - **Projelerim**: Filtrelenebilir proje galerisi (Yapay Zeka / Web Uygulaması) ve proje detay sayfaları
 
@@ -59,8 +63,8 @@ noindex satırını sil ve `python3 tools/uret.py` çalıştır.
 ## Uzun yazı ve izleme notu düzeni
 
 Uzun yazılar için ek bir okuma düzeni var. Kullanmak için sayfaya `css/okuma.css` ile
-`js/okuma.js` ekle ve makaleyi `<article class="post-article okuma">` olarak aç. Örnek:
-`yazi-nasil-konusulur.html`.
+`js/okuma.js` ekle ve makaleyi `<article class="post-article okuma">` olarak aç. Depoda
+şu an örnek bir yazı yok; aşağıdaki parçalar hazır bekliyor.
 
 Hazır parçalar:
 
@@ -100,8 +104,6 @@ sayfada varsa devreye girer, yoksa hiçbir şey yapmaz.
   `.quiz-result` içine emin olma / doğru bilme karşılaştırmasını yazar.
 - **Üç adımlı döngü şeması** (JS gerekmez): `.chart-canvas` içinde `.cycle-node`, `.cycle-text`,
   `.cycle-arrow`, `.cycle-head` sınıflı bir SVG; altında `.cycle-notes` kart ızgarası.
-
-Örnek: `yazi-muhendislik-temelleri.html`.
 
 ## Tasarım
 

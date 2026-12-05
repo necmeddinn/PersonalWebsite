@@ -28,7 +28,7 @@
     <meta name="twitter:description" content="Görüntü veya video akışları üzerinden araç plakalarını yüksek doğruluk ve optimize bellek kullanımıyla tespit edip okuyan iki aşamalı yapay zeka pipeline'ı.">
     <meta name="twitter:image" content="https://necmeddincunedioglu.com/img/plakatanima-cover.png">
     <title>İki Aşamalı YOLO Tabanlı Plaka Tanıma Sistemi | Necmeddin Cunedioğlu</title>
-    <link rel="alternate" type="application/rss+xml" title="Necmeddin Cunedioğlu — Yazılar ve Teknik Notlar" href="rss.xml">
+    <link rel="alternate" type="application/rss+xml" title="Necmeddin Cunedioğlu — Yazılar" href="rss.xml">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/proje-detay.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -71,8 +71,10 @@
                     <div class="project-text">
                         <h2>Proje Özeti</h2>
                         <p>
-                            Görüntü veya video akışları üzerinden araç plakalarını yüksek doğruluk ve optimize bellek kullanımıyla tespit edip okuyan (ALPR) iki aşamalı yapay zeka pipeline'ı.
-                            Önce aracı izole eder, ardından yalnızca araç bölgesinde plaka arar; sokak tabelaları ve reklam panoları gibi çevresel gürültüyü filtreler.
+                            Plaka okumanın zor kısmı plakayı okumak değil, kalabalık bir karede onu nerede arayacağını
+                            bilmek. Bu yüzden iş iki aşamaya bölündü: sistem önce aracı izole ediyor, sonra plakayı
+                            yalnızca o bölgede arıyor. Böylece sokak tabelaları ve reklam panoları gibi çevresel gürültü
+                            daha ilk adımda eleniyor; doğruluk artarken bellek kullanımı da makul kalıyor.
                         </p>
 
                         <h2>Problem &amp; Çözüm</h2>

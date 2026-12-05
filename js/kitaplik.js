@@ -72,7 +72,9 @@
         // Süzgeçsiz raf boşsa bölümü tamamen gizle; süzgeçte boşsa yalnızca not yaz.
         if (!kapsam.length) {
             if (raf.dataset.filtre === 'true') {
-                raf.innerHTML = '<p class="book-empty">Bu başlıkta henüz kitap yok.</p>';
+                raf.innerHTML = tumKitaplar.length
+                    ? '<p class="book-empty">Bu başlıkta henüz kitap yok.</p>'
+                    : '<p class="book-empty">Raf şimdilik boş. İlk kitaplar yakında burada olacak.</p>';
             } else {
                 gizle(raf);
             }

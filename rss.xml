@@ -5,39 +5,7 @@
     <link>https://necmeddincunedioglu.com/</link>
     <description>Yazılım, yapay zeka ve ilgimi çeken diğer konular üzerine yazılar ve notlar.</description>
     <language>tr</language>
-    <lastBuildDate>Sat, 05 Dec 2026 22:52:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:05:10 +0000</lastBuildDate>
     <atom:link href="https://necmeddincunedioglu.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>Çelik Gibi Görünmek</title>
-      <link>https://necmeddincunedioglu.com/yazi-celik-gibi-gorunmek.html</link>
-      <guid isPermaLink="true">https://necmeddincunedioglu.com/yazi-celik-gibi-gorunmek.html</guid>
-      <pubDate>Thu, 27 Aug 2026 09:00:00 +0000</pubDate>
-      <category>Yazı</category>
-      <description>Sosyal medyadan görüp on kitap okudum: Marcus Aurelius, Epiktetos, Seneca, Holiday, Greene, Gracián, Sun Tzu. Fark ettiğim şey kitaplarla ilgili değildi — aynı satırları okuyan iki ayrı kitle var. Neye katılıyorum, nerede duruyorum.</description>
-    </item>
-    <item>
-      <title>Bildiğini Nereden Biliyorsun?</title>
-      <link>https://necmeddincunedioglu.com/yazi-ustbilis.html</link>
-      <guid isPermaLink="true">https://necmeddincunedioglu.com/yazi-ustbilis.html</guid>
-      <pubDate>Wed, 26 Aug 2026 09:00:00 +0000</pubDate>
-      <category>Yazı</category>
-      <description>Bir konuyu bildiğini sanıp sonra tıkanmak, çoğu zaman bilgi eksikliği değil bir ölçüm hatası. Üstbiliş (metakognitif farkındalık) nedir, neden işe yarar ve nasıl uygulanır — üç soruluk küçük bir denemeyle birlikte.</description>
-    </item>
-    <item>
-      <title>Kısıt Altında İnşa Etmek</title>
-      <link>https://necmeddincunedioglu.com/yazi-muhendislik-temelleri.html</link>
-      <guid isPermaLink="true">https://necmeddincunedioglu.com/yazi-muhendislik-temelleri.html</guid>
-      <pubDate>Tue, 25 Aug 2026 09:00:00 +0000</pubDate>
-      <category>Teknik</category>
-      <description>Mühendislik bir hesap mı, yoksa bir karar mı? Bir projede tek bir sayıya karar vermek zorunda kaldığımda anladıklarım: seçim yapmak, katmanların sızdığı yerler, aşılamayan duvarlar ve kırılan sistemlerden geriye kalanlar.</description>
-    </item>
-    <item>
-      <title>Yetenek, Formüldeki En Küçük Harf</title>
-      <link>https://necmeddincunedioglu.com/yazi-nasil-konusulur.html</link>
-      <guid isPermaLink="true">https://necmeddincunedioglu.com/yazi-nasil-konusulur.html</guid>
-      <pubDate>Tue, 25 Aug 2026 09:00:00 +0000</pubDate>
-      <category>Yazı</category>
-      <description>Patrick Winston'ın MIT'de kırk yılı aşkın süredir tekrarladığı "How to Speak" dersinin omurgası: açılışta güçlendirme sözü, dikkati yöneten dört teknik, slayt kuralları ve kapanış. İzleme notları dizisinin ilki.</description>
-    </item>
   </channel>
 </rss>
