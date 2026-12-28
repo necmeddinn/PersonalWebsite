@@ -12,16 +12,6 @@
     margin: 0 auto;
 }
 
-.about-hello .lead {
-    margin-bottom: 24px;
-    font-family: var(--serif);
-    font-size: clamp(24px, 3vw, 32px);
-    font-weight: 400;
-    letter-spacing: -0.02em;
-    line-height: 1.3;
-}
-
-.about-hello p,
 .about-block p {
     margin-bottom: 22px;
     color: #2d2c29;
@@ -30,20 +20,17 @@
     line-height: 1.75;
 }
 
-.about-hello p:last-child,
 .about-block p:last-child {
     margin-bottom: 0;
 }
 
 .about-block a,
-.about-hello a,
 .about-contact p a {
     border-bottom: 1px solid #c4c0b4;
     transition: color var(--ease), border-color var(--ease);
 }
 
 .about-block a:hover,
-.about-hello a:hover,
 .about-contact p a:hover {
     color: var(--leaf);
     border-color: var(--leaf);
@@ -64,29 +51,8 @@
     line-height: 1.1;
 }
 
-.about-block h3 {
-    margin: 38px 0 14px;
-    color: var(--forest);
-    font-family: var(--sans);
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-}
-
 .about-block:last-child {
     margin-bottom: 0;
-}
-
-.about-note {
-    margin-top: 30px;
-    padding: 20px 22px;
-    border-left: 2px solid var(--forest);
-    background: var(--paper-warm);
-    color: var(--ink-soft);
-    font-family: var(--serif);
-    font-size: 16.5px !important;
-    line-height: 1.65;
 }
 
 /* --- Zaman çizgisi ------------------------------------------------------ */
@@ -101,10 +67,6 @@
     gap: 24px;
     padding: 28px 0;
     border-bottom: 1px solid var(--line);
-}
-
-.timeline-dot {
-    display: none;
 }
 
 .timeline-when {
@@ -130,102 +92,6 @@
     color: var(--body);
     font-size: 13.5px;
     line-height: 1.7;
-}
-
-/* --- Araçlar ve ilgi alanları ------------------------------------------ */
-
-.skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
-    gap: 1px;
-    margin-top: 8px;
-    background: var(--soft-line);
-}
-
-.skill-item {
-    padding: 20px 18px;
-    background: var(--paper);
-    transition: background var(--ease);
-}
-
-.skill-item:hover {
-    background: #fdfcf9;
-}
-
-.skill-icon {
-    display: block;
-    margin-bottom: 10px;
-    color: var(--leaf);
-    font-family: var(--serif);
-    font-size: 13px;
-    font-style: italic;
-}
-
-.skill-item h4 {
-    font-family: var(--serif);
-    font-size: 18px;
-    font-weight: 500;
-    line-height: 1.25;
-}
-
-.interests {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 7px;
-    margin-top: 8px;
-}
-
-/* --- Bölüm bağlantıları ------------------------------------------------ */
-
-.about-links {
-    display: grid;
-    gap: 1px;
-    margin-top: 8px;
-    background: var(--soft-line);
-}
-
-.about-links a {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: baseline;
-    gap: 6px 20px;
-    border: 0;
-    padding: 22px 20px;
-    background: var(--paper);
-    transition: background var(--ease);
-}
-
-.about-links a:hover {
-    background: #fdfcf9;
-}
-
-.about-links strong {
-    font-family: var(--serif);
-    font-size: 21px;
-    font-weight: 500;
-    letter-spacing: -0.015em;
-    transition: color var(--ease);
-}
-
-.about-links a:hover strong {
-    color: var(--leaf);
-}
-
-.about-links span {
-    grid-column: 1 / -1;
-    color: var(--body);
-    font-family: var(--sans);
-    font-size: 13px;
-    line-height: 1.7;
-}
-
-.about-links .arrow-icon {
-    align-self: center;
-    grid-column: 2;
-    grid-row: 1;
-    width: 17px;
-    height: 17px;
-    color: var(--faint);
 }
 
 /* --- İletişim ---------------------------------------------------------- */
@@ -282,7 +148,6 @@
         padding-top: 0;
     }
 
-    .about-hello p,
     .about-block p {
         font-size: 17.5px;
     }

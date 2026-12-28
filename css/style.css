@@ -689,8 +689,7 @@ button {
 .stack-list span,
 .tag,
 .tech-tag,
-.tech-chip,
-.interest-tag {
+.tech-chip {
     border: 1px solid #d8d4ca;
     border-radius: 100px;
     padding: 5px 10px;
