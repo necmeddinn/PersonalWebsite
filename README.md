@@ -203,5 +203,6 @@ Süzgeçsiz bir raf boş kalırsa bölüm kendiliğinden gizlenir.
 
 - Sitede kişisel fotoğraf kullanılmıyor; görsel kimlik daire içindeki NC harfleri ve kâğıt/orman
   yeşili palet üzerinden kurulu.
-- Proje kapakları: canlı sitelerin ekran görüntüleri (PomoStat, UseToolSuite) ve
+- Proje kapakları: canlı sitelerin ekran görüntüleri (PomoStat, UseToolSuite, Pratik
+  İngilizcem), Hisse Danışmanı'nın kendi önizleme çizimleri (portföy verisi olmadan) ve
   YouTube tanıtım videolarının kapakları (NTradeWeb, Fizyoterapi AI).

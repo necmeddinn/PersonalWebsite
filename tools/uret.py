@@ -22,6 +22,7 @@ SABIT_SAYFALAR = [
     ("kitaplik.html", "0.7"),
     ("proje-fizyoterapi-ai.html", "0.7"),
     ("proje-ntradeweb.html", "0.7"),
+    ("proje-fintech.html", "0.7"),
     ("proje-usetoolsuite.html", "0.7"),
     ("proje-pomostat.html", "0.7"),
     ("proje-pratikingilizcem.html", "0.7"),
