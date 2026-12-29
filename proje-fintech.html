@@ -114,92 +114,143 @@
                     </div>
                 </section>
 
-                <section class="screens" aria-labelledby="ekranlar">
-                    <h2 id="ekranlar">Uygulamadan Ekranlar</h2>
-                    <p>
+                <section class="plates" aria-labelledby="ekranlar">
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">Uygulamanın içi</p>
+                            <h2 id="ekranlar">Uygulamadan Ekranlar</h2>
+                        </div>
+                    </div>
+                    <p class="section-intro">
                         Görüntüler 29 Aralık 2026'da uygulamanın kendisinden alındı. Fiyatlar gerçek, portföydeki
-                        işlemler ise örnek. Ekranlarda yazanlar yatırım tavsiyesi değildir. Büyütmek için görsele tıkla.
+                        işlemler ise örnek. Ekranlarda yazanlar yatırım tavsiyesi değildir. Bir görsele tıklayınca
+                        ekranın tamamı açılıyor.
                     </p>
-                    <div class="screens-grid">
-                        <figure class="screen screen-wide">
-                            <a href="img/fintech-ozet.webp" target="_blank" rel="noopener noreferrer" aria-label="Şirket sayfası ekranını büyük aç">
-                                <img src="img/fintech-ozet.webp" alt="BİM sayfası: bir yıllık fiyat grafiği, tahmin aralığı, göstergeler ve beş sürenin tahmin tablosu" width="1800" height="1231" loading="lazy">
+                    <div class="plates-grid">
+                        <figure class="plate plate-full dark">
+                            <a class="plate-art" href="img/fintech-ozet.webp" aria-label="Şirket sayfası: ekranın tamamını aç">
+                                <picture>
+                                    <source media="(max-width: 760px)" srcset="img/fintech-ozet-yakin.webp" width="1268" height="946">
+                                    <img src="img/fintech-ozet.webp" alt="BİM sayfası: bir yıllık fiyat grafiği, tahmin aralığı, göstergeler ve beş sürenin tahmin tablosu" width="2480" height="1696" loading="lazy">
+                                </picture>
+                                <span class="plate-open"><svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
                             </a>
                             <figcaption>
-                                <strong>Şirket sayfası</strong>
-                                <span>Solda piyasalar ve izlenen şirketler var, sağda seçilen şirket. En üstte tek cümlelik bir özet duruyor. Grafikteki mavi alan, fiyatın 10 seferin 8'inde içinde kalması beklenen aralık. Altında 1 haftadan 1 yıla beş sürenin tahmini var.</span>
+                                <span class="plate-no">01</span>
+                                <h3>Şirket sayfası</h3>
+                                <p>Solda piyasalar ve izlenen şirketler var, sağda seçilen şirket. En üstte tek cümlelik bir özet duruyor. Grafikteki mavi alan, fiyatın 10 seferin 8'inde içinde kalması beklenen aralık.</p>
                             </figcaption>
                         </figure>
-                        <figure class="screen">
-                            <a href="img/fintech-ayrinti.webp" target="_blank" rel="noopener noreferrer" aria-label="Ayrıntılar ekranını büyük aç">
-                                <img src="img/fintech-ayrinti.webp" alt="BİM için beş sürenin olasılıkları, testteki isabetleri ve sert düşüş riski" width="1800" height="1231" loading="lazy">
+                        <figure class="plate plate-side sage run">
+                            <a class="plate-art" href="img/fintech-ayrinti.webp" aria-label="Ayrıntılar: ekranın tamamını aç">
+                                <picture>
+                                    <source media="(max-width: 760px)" srcset="img/fintech-ayrinti-yakin.webp" width="767" height="562">
+                                    <img src="img/fintech-ayrinti-kesit.webp" alt="BİM için beş sürenin tahminleri ve bu tahminlerin testteki isabetleri" width="1912" height="784" loading="lazy">
+                                </picture>
+                                <span class="plate-open"><svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
                             </a>
                             <figcaption>
-                                <strong>Ayrıntılar</strong>
-                                <span>Her tahminin yanında, aynı güvenle söylenenlerin testte ne kadar tuttuğu yazıyor. Emin olunmayan yerde yön söylenmiyor, "belirsiz" deniyor.</span>
+                                <span class="plate-no">02</span>
+                                <h3>Ayrıntılar</h3>
+                                <p>Her tahminin yanında, aynı güvenle söylenenlerin testte ne kadar tuttuğu yazıyor. Emin olunmayan yerde yön söylenmiyor, "belirsiz" deniyor.</p>
                             </figcaption>
                         </figure>
-                        <figure class="screen">
-                            <a href="img/fintech-suzgec.webp" target="_blank" rel="noopener noreferrer" aria-label="Süzgeç ekranını büyük aç">
-                                <img src="img/fintech-suzgec.webp" alt="Şirketleri süzme balonu: hazır görünümler ve ölçütler, 92 şirketten 32'si uyuyor" width="1800" height="1231" loading="lazy">
+                        <figure class="plate plate-small sand natural">
+                            <a class="plate-art" href="img/fintech-suzgec.webp" aria-label="Süzgeç: ekranın tamamını aç" data-sol="0">
+                                <picture>
+                                    <img src="img/fintech-suzgec-kesit.webp" alt="Şirketleri süzme balonu: hazır görünümler ve ölçütler, 92 şirketten 32'si uyuyor" width="656" height="842" loading="lazy">
+                                </picture>
+                                <span class="plate-open"><svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
                             </a>
                             <figcaption>
-                                <strong>Süzgeç</strong>
-                                <span>92 şirket; ucuzluk, borç, risk ya da katılım endeksi gibi ölçütlerle daraltılıyor. Burada "ucuz ve işleri sağlam" seçili, 32 şirket kalmış.</span>
+                                <span class="plate-no">03</span>
+                                <h3>Süzgeç</h3>
+                                <p>92 şirket; ucuzluk, borç, risk ya da katılım endeksi gibi ölçütlerle daraltılıyor. Burada "ucuz ve işleri sağlam" seçili, 32 şirket kalmış.</p>
                             </figcaption>
                         </figure>
-                        <figure class="screen">
-                            <a href="img/fintech-karsilastirma.webp" target="_blank" rel="noopener noreferrer" aria-label="Karşılaştırma masası ekranını büyük aç">
-                                <img src="img/fintech-karsilastirma.webp" alt="BİM, Migros, gram altın ve BIST 100'ün getiri ve oranlarının karşılaştırma tablosu" width="1800" height="1231" loading="lazy">
+                        <figure class="plate plate-large sage bleed">
+                            <a class="plate-art" href="img/fintech-karsilastirma.webp" aria-label="Karşılaştırma masası: ekranın tamamını aç">
+                                <picture>
+                                    <source media="(max-width: 760px)" srcset="img/fintech-karsilastirma-yakin.webp" width="1080" height="822">
+                                    <img src="img/fintech-karsilastirma-kesit.webp" alt="BİM, Migros, gram altın ve BIST 100'ün getiri ve oranlarını yan yana gösteren tablo" width="1820" height="1052" loading="lazy">
+                                </picture>
+                                <span class="plate-open"><svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
                             </a>
                             <figcaption>
-                                <strong>Karşılaştırma masası</strong>
-                                <span>İki ila dört varlık yan yana geliyor. Her satırda aynı ölçü var, en elverişli değer mavi zeminde.</span>
+                                <span class="plate-no">04</span>
+                                <h3>Karşılaştırma masası</h3>
+                                <p>İki ila dört varlık yan yana geliyor. Her satırda aynı ölçü var, en elverişli değer mavi zeminde.</p>
                             </figcaption>
                         </figure>
-                        <figure class="screen">
-                            <a href="img/fintech-altin.webp" target="_blank" rel="noopener noreferrer" aria-label="Altın ve gümüş ekranını büyük aç">
-                                <img src="img/fintech-altin.webp" alt="Gram altın sayfası: fiyat grafiği, tahmin aralığı ve göstergeler" width="1800" height="1231" loading="lazy">
+                        <figure class="plate plate-side flip sand drop">
+                            <a class="plate-art" href="img/fintech-altin.webp" aria-label="Altın ve gümüş: ekranın tamamını aç">
+                                <picture>
+                                    <source media="(max-width: 760px)" srcset="img/fintech-altin-yakin.webp" width="574" height="974">
+                                    <img src="img/fintech-altin-kesit.webp" alt="Gram altın sayfası: fiyat grafiği, tahmin aralığı ve altına özel göstergeler" width="1912" height="1178" loading="lazy">
+                                </picture>
+                                <span class="plate-open"><svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
                             </a>
                             <figcaption>
-                                <strong>Altın ve gümüş</strong>
-                                <span>Altının modeli hisselerinkinden ayrı. Ekran, yükseliş beklentisinin altından değil kurdan geldiğini de söylüyor.</span>
+                                <span class="plate-no">05</span>
+                                <h3>Altın ve gümüş</h3>
+                                <p>Altının modeli hisselerinkinden ayrı. Ekran, yükseliş beklentisinin altından değil kurdan geldiğini de söylüyor.</p>
                             </figcaption>
                         </figure>
-                        <figure class="screen">
-                            <a href="img/fintech-portfoy.webp" target="_blank" rel="noopener noreferrer" aria-label="Portföy ve kasa ekranını büyük aç">
-                                <img src="img/fintech-portfoy.webp" alt="Örnek işlemlerle doldurulmuş portföy ekranı: toplam varlık, nakit, kâr/zarar kartları ve grafikler" width="1800" height="1231" loading="lazy">
+                        <figure class="plate plate-full dark run">
+                            <a class="plate-art" href="img/fintech-portfoy.webp" aria-label="Portföy ve kasa: ekranın tamamını aç">
+                                <picture>
+                                    <source media="(max-width: 760px)" srcset="img/fintech-portfoy-yakin.webp" width="1132" height="1088">
+                                    <img src="img/fintech-portfoy-kesit.webp" alt="Örnek işlemlerle doldurulmuş portföy ekranı: toplam varlık, nakit, kâr/zarar kartları ve grafikler" width="1912" height="1293" loading="lazy">
+                                </picture>
+                                <span class="plate-open"><svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
                             </a>
                             <figcaption>
-                                <strong>Portföy ve kasa</strong> <em>örnek işlemlerle</em>
-                                <span>Kâr/zarar; TL, enflasyondan arındırılmış TL, dolar ve gram altınla okunabiliyor. Kasada bekleyen paranın enflasyonda ne kaybettiği de yazıyor.</span>
+                                <span class="plate-no">06</span>
+                                <h3>Portföy ve kasa</h3>
+                                <span class="project-status">Örnek işlemlerle</span>
+                                <p>Kâr/zarar; TL, enflasyondan arındırılmış TL, dolar ve gram altınla okunabiliyor. Kasada bekleyen paranın enflasyonda ne kaybettiği de yazıyor.</p>
                             </figcaption>
                         </figure>
-                        <figure class="screen">
-                            <a href="img/fintech-alim.webp" target="_blank" rel="noopener noreferrer" aria-label="Alımı dene ekranını büyük aç">
-                                <img src="img/fintech-alim.webp" alt="Örnek portföyde 25.000 TL'lik bir alımın etkisini gösteren simülatör" width="1800" height="1231" loading="lazy">
+                        <figure class="plate plate-small sage">
+                            <a class="plate-art" href="img/fintech-alim.webp" aria-label="Alımı dene: ekranın tamamını aç">
+                                <picture>
+                                    <img src="img/fintech-alim-kesit.webp" alt="Örnek portföyde 25.000 TL'lik bir alımın etkisini gösteren simülatör" width="1076" height="1250" loading="lazy">
+                                </picture>
+                                <span class="plate-open"><svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
                             </a>
                             <figcaption>
-                                <strong>Alımı dene</strong> <em>örnek işlemlerle</em>
-                                <span>Bir alımın ortalama maliyeti, ağırlığı, kasayı ve riski nasıl değiştireceğini deftere yazmadan gösteriyor.</span>
+                                <span class="plate-no">07</span>
+                                <h3>Alımı dene</h3>
+                                <span class="project-status">Örnek işlemlerle</span>
+                                <p>Bir alımın ortalama maliyeti, ağırlığı, kasayı ve riski nasıl değiştireceğini deftere yazmadan gösteriyor.</p>
                             </figcaption>
                         </figure>
-                        <figure class="screen">
-                            <a href="img/fintech-karne.webp" target="_blank" rel="noopener noreferrer" aria-label="Canlı karne ekranını büyük aç">
-                                <img src="img/fintech-karne.webp" alt="Canlı karne penceresi: hisseler ile altın ve gümüş için ilk sonuçların geleceği günler" width="1800" height="1231" loading="lazy">
+                        <figure class="plate plate-large sand">
+                            <a class="plate-art" href="img/fintech-rehber.webp" aria-label="Finans rehberi: ekranın tamamını aç">
+                                <picture>
+                                    <source media="(max-width: 760px)" srcset="img/fintech-rehber-yakin.webp" width="846" height="865">
+                                    <img src="img/fintech-rehber-kesit.webp" alt="Finans rehberindeki bileşik getiri ve enflasyon simülatörü" width="1370" height="929" loading="lazy">
+                                </picture>
+                                <span class="plate-open"><svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
                             </a>
                             <figcaption>
-                                <strong>Canlı karne</strong>
-                                <span>Her günün tahmini, sonucu belli olmadan kaydediliyor ve sonradan değiştirilmiyor. Kayıt 24 Aralık 2026'da başladı, ilk sonuçlar 31 Aralık'ta gelecek.</span>
+                                <span class="plate-no">08</span>
+                                <h3>Finans rehberi</h3>
+                                <p>15 kısa ders ve sürgülü simülasyonlar. Buradaki simülasyon, hesaptaki para büyürken alım gücünün aynı hızla artmadığını gösteriyor.</p>
                             </figcaption>
                         </figure>
-                        <figure class="screen">
-                            <a href="img/fintech-rehber.webp" target="_blank" rel="noopener noreferrer" aria-label="Finans rehberi ekranını büyük aç">
-                                <img src="img/fintech-rehber.webp" alt="Finans rehberinde nominal ve reel getiri dersi, bileşik getiri ve enflasyon simülatörü" width="1800" height="1342" loading="lazy">
+                        <figure class="plate plate-side sage">
+                            <a class="plate-art" href="img/fintech-karne.webp" aria-label="Canlı karne: ekranın tamamını aç">
+                                <picture>
+                                    <source media="(max-width: 760px)" srcset="img/fintech-karne-yakin.webp" width="594" height="444">
+                                    <img src="img/fintech-karne-kesit.webp" alt="Canlı karne penceresi: hisse tahminlerinin ilk sonuçlarının geleceği günler" width="1716" height="640" loading="lazy">
+                                </picture>
+                                <span class="plate-open"><svg aria-hidden="true" viewBox="0 0 16 16" class="arrow-icon"><path d="M4 12 12 4M5 4h7v7" /></svg></span>
                             </a>
                             <figcaption>
-                                <strong>Finans rehberi</strong>
-                                <span>15 kısa ders ve sürgülü simülasyonlar. Buradaki simülasyon, hesaptaki para büyürken alım gücünün aynı hızla artmadığını gösteriyor.</span>
+                                <span class="plate-no">09</span>
+                                <h3>Canlı karne</h3>
+                                <p>Her günün tahmini, sonucu belli olmadan kaydediliyor ve sonradan değiştirilmiyor. Kayıt 24 Aralık 2026'da başladı, ilk sonuçlar 31 Aralık'ta gelecek.</p>
                             </figcaption>
                         </figure>
                     </div>

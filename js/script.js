@@ -1,7 +1,8 @@
-// Site genelinde çalışan küçük yardımcılar: alt bilgideki yıl ve proje galerisi.
+// Site genelinde çalışan küçük yardımcılar: alt bilgideki yıl, proje galerisi ve ekran görüntüleri.
 document.addEventListener('DOMContentLoaded', () => {
     yilYaz();
     galeriler();
+    ekranKutusu();
 });
 
 // Alt bilgideki telif yılını güncel tutar.
@@ -63,5 +64,71 @@ function galeriler() {
                 ciz();
             });
         });
+    });
+}
+
+// Proje sayfasındaki ekran görüntüsünün tamamını sayfadan çıkmadan açar.
+// Betik çalışmazsa bağlantı görseli doğrudan açar.
+function ekranKutusu() {
+    const baglantilar = [...document.querySelectorAll('.plate-art')];
+    if (!baglantilar.length || typeof HTMLDialogElement === 'undefined') return;
+
+    const kutu = document.createElement('dialog');
+    kutu.className = 'viewer';
+    kutu.setAttribute('aria-label', 'Ekran görüntüsü');
+    kutu.innerHTML = `
+        <div class="viewer-bar">
+            <span class="viewer-title" aria-live="polite"></span>
+            <button type="button" data-is="kapat">Kapat</button>
+        </div>
+        <div class="viewer-stage"><img alt=""></div>
+        <div class="viewer-nav">
+            <button type="button" data-is="geri">← Önceki</button>
+            <span class="viewer-count"></span>
+            <button type="button" data-is="ileri">Sonraki →</button>
+        </div>`;
+    document.body.appendChild(kutu);
+
+    const sahne = kutu.querySelector('.viewer-stage');
+    const gorsel = sahne.querySelector('img');
+    let sira = 0;
+
+    // Dar ekranda kenar çubuğunu atlayıp asıl içerikten başlar.
+    const hizala = () => {
+        const oran = Number(baglantilar[sira].dataset.sol ?? 0.215);
+        sahne.scrollLeft = gorsel.offsetWidth * oran;
+    };
+
+    const goster = (yeni) => {
+        sira = (yeni + baglantilar.length) % baglantilar.length;
+        const levha = baglantilar[sira].closest('.plate');
+        gorsel.src = baglantilar[sira].href;
+        gorsel.alt = levha.querySelector('img').alt;
+        kutu.querySelector('.viewer-title').textContent = levha.querySelector('h3').textContent;
+        kutu.querySelector('.viewer-count').textContent = `${sira + 1} / ${baglantilar.length}`;
+        hizala();
+    };
+
+    gorsel.addEventListener('load', hizala);
+
+    baglantilar.forEach((baglanti, i) => {
+        baglanti.addEventListener('click', (olay) => {
+            if (olay.metaKey || olay.ctrlKey || olay.shiftKey) return;
+            olay.preventDefault();
+            kutu.showModal();
+            goster(i);
+        });
+    });
+
+    kutu.addEventListener('click', (olay) => {
+        const is = olay.target.dataset.is;
+        if (is === 'geri') goster(sira - 1);
+        else if (is === 'ileri') goster(sira + 1);
+        else if (is === 'kapat' || olay.target === sahne) kutu.close();
+    });
+
+    kutu.addEventListener('keydown', (olay) => {
+        if (olay.key === 'ArrowLeft') goster(sira - 1);
+        if (olay.key === 'ArrowRight') goster(sira + 1);
     });
 }

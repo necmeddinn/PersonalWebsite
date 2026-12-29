@@ -207,4 +207,5 @@ Süzgeçsiz bir raf boş kalırsa bölüm kendiliğinden gizlenir.
   İngilizcem), Hisse Danışmanı'nın gerçek ekranları ve YouTube tanıtım videolarının
   kapakları (NTradeWeb, Fizyoterapi AI).
 - Hisse Danışmanı ekranlarında (`img/fintech-*.webp`) portföydeki işlemler örnektir; gerçek
-  defterle görüntü alınmaz.
+  defterle görüntü alınmaz. `-kesit` geniş ekranın, `-yakin` telefonun yakın planı; soneksiz
+  dosya tıklayınca açılan tam ekran.
